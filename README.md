@@ -1,1 +1,3 @@
-# ott-streaming-front-end-ui-336713
+# Project Repository
+
+This is the initial README file for the project.
